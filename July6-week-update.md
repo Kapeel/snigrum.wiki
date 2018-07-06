@@ -1,7 +1,7 @@
 ## access servers
 * BNB
 * JetStream
-* Atmosphere - pending 
+* Atmosphere 
 
 ## Dataset
 

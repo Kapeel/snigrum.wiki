@@ -1,3 +1,8 @@
+## access servers
+* BNB
+* JetStream
+* Atmosphere - pending 
+
 ## Dataset
 
 ## Evidence for MAKER
